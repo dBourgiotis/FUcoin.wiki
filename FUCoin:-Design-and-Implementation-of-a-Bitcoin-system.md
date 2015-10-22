@@ -1,4 +1,4 @@
-Done by Larissa Zech and Benjamin Zengin
+Done by Larissa Zech and Benjamin Zengin, see [PDF](https://github.com/dimitrisMaf28/FUcoin/files/18544/FUCoin_Zech_Zengin.pdf)
 
 ## Bitcoin
 Every user has Bitcoin core software and a digital wallet.
