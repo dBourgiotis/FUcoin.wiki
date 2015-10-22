@@ -41,3 +41,10 @@ Complete transaction history is saved in block chain. -> security, consistency
 - (one) solution: distributed commit -> increases probability that either all or none nodes change their state
 - the user, that sends a payment, acts as the coordinator
 .... details tbd ....
+
+### Experiments
+-> see pdf
+
+## Conclusion
+All tests were successful, but for the transaction server. problems remain.
+Akka framework positive for communication, understanding of problems with statistics server not good.
