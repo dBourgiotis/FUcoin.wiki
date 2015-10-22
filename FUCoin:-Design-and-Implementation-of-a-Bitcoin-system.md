@@ -1,3 +1,5 @@
+Done by Larissa Zech and Benjamin Zengin
+
 ## Bitcoin
 Every user has Bitcoin core software and a digital wallet.
 Complete transaction history is saved in block chain. -> security, consistency
