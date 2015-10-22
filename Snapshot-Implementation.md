@@ -1,4 +1,5 @@
 ## FUCoin Components
+Done by Alexander Stein and Jakob Warkotsch
 
 ### Wallet
 Wallets are participants of the FUCoin network. They consist of:
