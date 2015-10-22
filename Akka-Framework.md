@@ -1,6 +1,6 @@
 ## Other Possible Frameworks
-[Quasar](http://www.paralleluniverse.co/quasar/)
-[Orbit](http://orbit.bioware.com/)
+- [Quasar](http://www.paralleluniverse.co/quasar/)
+- [Orbit](http://orbit.bioware.com/)
 
 ## Tutorials
 - [Official Website](http://www.akka.io)
