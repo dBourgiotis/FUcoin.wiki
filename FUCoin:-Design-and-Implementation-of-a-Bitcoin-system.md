@@ -31,7 +31,9 @@ Complete transaction history is saved in block chain. -> security, consistency
 - If wallet, that should receive a payment, is not part of the list of known nodes, no direct transaction is possible.
 - solution: every transaction begins with TryTransaction message and a TTL (time to live) to your own wallet
 - if receiver wallet is known, 2-phase commit is started
-- if not: 
+- if not: wallet forwards TryTransaction message to receiver node, if known, else arbitrary neighbour
+- message is forwarded until wallet is found or TTL is 0. If TTL is expired, a TransactionFailed message is sent
+- only one simultaneous transaction per user is allowed 
 
 ### 2-Phase Distributed Commit
 - each wallet's balance is synchronized with a certain number of neighbour nodes -> ensures rejoin possible
