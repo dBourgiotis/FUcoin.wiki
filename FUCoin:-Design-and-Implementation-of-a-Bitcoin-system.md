@@ -1,8 +1,9 @@
-### Bitcoin
+## Bitcoin
 Every user has Bitcoin core software and a digital wallet.
 Complete transaction history is saved in block chain. -> security, consistency
 
-###FUCoin
+## FUCoin
+### General
 - no block chain / cryptographical computations
 - every participant has exactly one wallet and keeps that forever
 - to join the network a user has to know the address to the statistics server
