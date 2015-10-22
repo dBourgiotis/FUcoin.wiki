@@ -16,6 +16,7 @@ Complete transaction history is saved in block chain. -> security, consistency
     - the states of all synchronizing wallets is broadcasted to all participants, rejoin possible
 - the statistics server is an optional participant which collects information about the network
     - if the state of a wallet changes, it is transmitted to the server. it ensures consistency -> sum of balances equals money supply
+
 ### Rejoin
 - check if latest valid state is still in network
 - user, that rejoins, gets a list of nodes from the server and searches for their wallet
@@ -25,4 +26,5 @@ Complete transaction history is saved in block chain. -> security, consistency
     - all participants receive the message, no replication because of uuid
     - rejoining user doesn't know, when algorithm terminates -> timeout
     - if statistics server is used -> just query it for wallet
+
 ### 2-Phase Distributed Commit
