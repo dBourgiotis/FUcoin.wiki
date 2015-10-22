@@ -10,7 +10,7 @@ Complete transaction history is saved in block chain. -> security, consistency
     - if no server is used, at least one participant of the network has to be known
 - the server saves name, address, and initial balance and sends the list of participants
 - further communication mainly happens between the active wallets
-    - every wallet contains a list of participants and saves the states of some synchronizing wallets (?)
+    - every wallet contains a list of participants and saves the states of some synchronizing wallets
 - the user can start a transaction via the console
 - the user can leave the framework via the console
     - the states of all synchronizing wallets is broadcasted to all participants, rejoin possible
@@ -19,7 +19,7 @@ Complete transaction history is saved in block chain. -> security, consistency
 
 ### Rejoin
 - check if latest valid state is still in network
-- user, that rejoins, gets a list of nodes from the server and searches for their wallet
+- user, that rejoins, gets a list of nodes from the server and searches for his/her wallet
     - arbitrary node is picked and queried for the wallet.
     - if wallet is available, it's sent back.
     - if not -> new UUID created and gossiping search (contains name of wallet, initiator and uuid) for wallet is sent to all known neighbours
@@ -27,4 +27,15 @@ Complete transaction history is saved in block chain. -> security, consistency
     - rejoining user doesn't know, when algorithm terminates -> timeout
     - if statistics server is used -> just query it for wallet
 
+### Transactions to Unknown Wallets
+- If wallet, that should receive a payment, is not part of the list of known nodes, no direct transaction is possible.
+- solution: every transaction begins with TryTransaction message and a TTL (time to live) to your own wallet
+- if receiver wallet is known, 2-phase commit is started
+- if not: 
+
 ### 2-Phase Distributed Commit
+- each wallet's balance is synchronized with a certain number of neighbour nodes -> ensures rejoin possible
+- but: states must be consistent between nodes
+- (one) solution: distributed commit -> increases probability that either all or none nodes change their state
+- the user, that sends a payment, acts as the coordinator
+.... details tbd ....
