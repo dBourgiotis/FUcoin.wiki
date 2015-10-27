@@ -16,7 +16,7 @@ Joins consist of two steps and allow a wallet to join a new network.
 **Second step**:
     The receiver wallet adds the new wallet to its `localNeighbors` and sends back its `localNeighbors` to the joining wallet, which saves them.
 
-### SoterOrUpdate
+### StoreOrUpdate
 The `ActualWallet` is sent to another participant and saved at their `backedUpNeighbors`. If already existent, it's overwritten.
 
 ### Invalidate
