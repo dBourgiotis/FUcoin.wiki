@@ -1,4 +1,4 @@
-## Other Possible Frameworks
+## Alternative Frameworks
 - [Quasar](http://www.paralleluniverse.co/quasar/)
 - [Orbit](http://orbit.bioware.com/)
 
