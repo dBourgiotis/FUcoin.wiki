@@ -1,0 +1,1 @@
+- [2015-10-27 Meeting with Frau Wolter](https://github.com/dimitrisMaf28/FUcoin/wiki/2015-10-27-Meeting-with-Frau-Wolter)
