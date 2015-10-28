@@ -1,1 +1,2 @@
 - [Akka Framework](https://github.com/dimitrisMaf28/FUcoin/wiki/Akka-Framework)
+- [Interface](https://github.com/dimitrisMaf28/FUcoin/wiki/Interface)
