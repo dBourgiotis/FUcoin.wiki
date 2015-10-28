@@ -1,1 +1,10 @@
--
+- It will be our task to define a well-suited interface. There is no _right_ way, but every decision should be well evaluated and explained
+    - Minimal requirements:
+        - Methods to implement: Transaction, Rejoin, Leave, Join
+        - Several distributed algorithms can be implemented: Leader Election, Snapshot, ...
+    - To better understand our task, Frau Wolter will send us the code repositories managed by _Simon Schmitt_ on Oct 28th. Especially interesting is the implementation of a gui for FUCoin, where every node has one window and the nodes can be on distributed systems
+- On Nov 10th, we will give our first talk covering the following topics:
+    - Quickly introduce topic
+    - Plan / expectation on what we can present at the end of the course (main/optional goals)
+    - How is the group organized
+- For the task, we agreed on for the next meeting on the 5th of November, see [corresponding issue](http)
