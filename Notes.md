@@ -1,9 +1,23 @@
+## Code
+- Simon Schmitt
+    - GUI implementation as a good starting point -> each node, one window also on distributed machiens
+- We get the repos on 28th of October
+- Methods to implement: Transaction, Rejoin, Leave, Join, (SaveBackup)
+- Different algorithms like leader election, snapshot, ...
+- presentation on 10th of November
+    - introduce project topic
+    - plan for the end product
+- task for next week
+    - read the repos
+    - think about wallets / nodes 
+    - read the reports
+    - read the documentation of akka as far as possible, what parts are important for us
 ## Interface
 - User + Wallet / Wallet
 - Save known Users / Wallets
 - Save other Wallets' state backup
 - Optional statistics server
-- Methods: Transaction, Rejoin, Leave, Join, SaveBackup
+- Methods: Transaction, Rejoin, Leave, Join, (SaveBackup)
 
 ## Akka Framework
 ### General
