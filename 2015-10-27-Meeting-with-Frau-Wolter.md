@@ -7,4 +7,4 @@
     - Quickly introduce topic
     - Plan / expectation on what we can present at the end of the course (main/optional goals)
     - How is the group organized
-- For the tasks, we agreed on for the next meeting on the 5th of November, see [corresponding issue](http)
+- For the tasks, we agreed on for the next meeting on the 5th of November, see [corresponding issue](https://github.com/dimitrisMaf28/FUcoin/issues/3)
