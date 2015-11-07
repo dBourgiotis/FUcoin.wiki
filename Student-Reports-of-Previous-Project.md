@@ -1,6 +1,7 @@
 - Code
     - [Gitlab Repo: Previous Projects](https://git.imp.fu-berlin.de/kimk8/DS15)
     - [FUCoin Git Repo](https://github.com/DenniJensen/FU-Coin)
+    - [FUCoin Git Repo 2](https://github.com/LichtiNam/vs-wallet)
 - Reports
     - [Snapshot Implementation](https://github.com/dimitrisMaf28/FUcoin/wiki/Snapshot-Implementation)
     - [FUCoin: Design and Implementation of a Bitcoin system](https://github.com/dimitrisMaf28/FUcoin/wiki/FUCoin:-Design-and-Implementation-of-a-Bitcoin-system)
