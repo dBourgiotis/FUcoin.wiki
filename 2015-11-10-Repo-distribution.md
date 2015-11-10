@@ -26,7 +26,7 @@ WagnerWongDrewingKostulski
 - Classes
 - Which algorithm
 - Documentation: goals vs results?
-- Whats important for the__interface__?
+- Whats important for the __interface__?
 - nodes + wallets vs wallets only
 
 ## Next Meeting 2015-11-12 1 pm, Mensa
