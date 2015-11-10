@@ -1,4 +1,5 @@
-(Gitlab Branches)[https://git.imp.fu-berlin.de/2015SSDistributedSystems/DS15/branches]
+[Gitlab Branches](https://git.imp.fu-berlin.de/2015SSDistributedSystems/DS15/branches)
+[Wiki for Summaries](https://github.com/dimitrisMaf28/FUcoin/wiki/Student-Reports-of-Previous-Project)
 
 ### Alex
 - DammLasarzik  
