@@ -1,4 +1,5 @@
 /Java
+
 /compile with mvn compile exec:java -Dexec.mainClass="fu_berlin.ds.Wallet"
 
 Summary of what they did;
