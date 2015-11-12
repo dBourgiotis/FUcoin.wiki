@@ -2,11 +2,9 @@
 - We'll have nodes and wallets
 
 ## Optional Ideas
-- Teacher and students, coins for extra(+) / missed(-) homework
--  
+- usecase: Teacher and students, coins for extra(+) / missed(-) homework
+- backend offers RESTful API, JS/Angular frontend
 
-## (Node)
-###
 
 ## Wallets 
 ### Methods
