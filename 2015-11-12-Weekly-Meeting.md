@@ -13,6 +13,7 @@
     - rejoin: for the joining wallet, there is no difference between join/rejoin. The other wallets send back initial/backedUp state.
 - Leave: 
 - Transaction: 
+
 ### Properties
 - UUID
 - name
