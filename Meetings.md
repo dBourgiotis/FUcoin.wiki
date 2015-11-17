@@ -1,3 +1,4 @@
 - [2015-10-27 Meeting with Frau Wolter](https://github.com/dimitrisMaf28/FUcoin/wiki/2015-10-27-Meeting-with-Frau-Wolter)
 - [2015-11-10 Repo summaries distribution](https://github.com/dimitrisMaf28/FUcoin/wiki/2015-11-10-Repo-distribution)
+- [2015-11-17 Weekly - Repos discussion, Prototype implementation](https://github.com/dimitrisMaf28/FUcoin/wiki/2015-11-12-Weekly-Meeting)
 - [2015-11-17 Meeting with Frau Wolter](https://github.com/dimitrisMaf28/FUcoin/wiki/2015-11-17-Weekly-meeting-with-Frau-Wolter)
