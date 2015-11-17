@@ -7,6 +7,7 @@
 - java
 - tests: implement two algorithms, and back and forth between algorithm<->interface as integratnion test
 - a long meeting before christmas, so we have tasks for christmas
+
 ## Questions 
 ### Is there gonna be percistence? Network gone -> information lost?
 It should be percitent. Only save your own balance. Not other wallets' balance.
