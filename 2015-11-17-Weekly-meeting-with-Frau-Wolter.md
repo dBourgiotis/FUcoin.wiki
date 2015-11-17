@@ -21,7 +21,7 @@
 - no confirmation/acceptance
 
 ### Initial Amounts
-- Either add from outside, or __initial value__.
+- Either add from outside, or initial value.
 
 ### Neighbourlist
 - only talk to neighbours that you know until ONE knows the answer.
