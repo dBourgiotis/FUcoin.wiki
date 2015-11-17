@@ -10,29 +10,28 @@
 
 ## Questions 
 ### Is there gonna be percistence? Network gone -> information lost?
-It should be percitent. Only save your own balance. Not other wallets' balance.
+- It should be percitent. Only save your own balance. Not other wallets' balance.
+
 ### First idea: Duplicate all information completely amongst all nodes/wallets. Already too specific algorithm? If not, then information might be lost, if 9 nodes of a 10 nodes network leave.
-- how long is the neighbour list?
-- 
+- Transactions are only possible with nodes, that are present in the network.
+- It is not needed to store the balance of other nodes.
+
 ### Transaction confirmation required? -> Only send money, no requests.
+- Transactions with positive/negative amount
+- no confirmation/acceptance
 
-### 
+### Initial Amounts
+- Either add from outside, or __initial value__.
 
-Either add from outside, or initial value.
+### Neighbourlist
+- only talk to neighbours that you know until ONE knows the answer.
+- max. ammount of neighbour list
+- when does the network get partioned? -> Play with parameters as TTL, list length in resp. to network size
+- idea: when I don't know enough people > min, I ask my neighbours for their neighbours.
 
-Only transactions with nodes in the network.
+## Assumptions
+- all processes and communication are completely correct, not communication gets lost.
+- TTL for transaction, neighbours.
+- nodes know, what wallets they want to make transactions to. -> wallet uids are external input
+- where do initial neighbours come from
 
-only talk to neighbours that you know until ONE knows the answer.
-
-max. ammount of neighbour list
-when does the network get partioned, 
-
-all processes and communication are completely correct.
-
-TTL for transaction, neighbours.
-
-nodes know, what wallets they want to make transactions to.
-
-no confirmation.
-
-if I know not enough people, i ask other people for their neighbours.
