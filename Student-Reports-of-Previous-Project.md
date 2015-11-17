@@ -9,5 +9,4 @@
     - [zenging](https://github.com/dimitrisMaf28/FUcoin/wiki/zengin)
     - [studieroswald](https://github.com/dimitrisMaf28/FUcoin/wiki/studieroswald)
     - [kailars](https://github.com/dimitrisMaf28/FUcoin/wiki/kailars)
-    
-     -[adamf](https://github.com/dimitrisMaf28/FUcoin/wiki/adamf)
+    - [adamf](https://github.com/dimitrisMaf28/FUcoin/wiki/adamf)
