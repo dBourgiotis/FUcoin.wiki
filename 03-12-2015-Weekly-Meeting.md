@@ -6,5 +6,6 @@
     -initialisation with the address to the network
     -randomely added some neighbors
     -
+
 ## Mockup implementation
 - RemoteActor -> Lookup akka-ASK pattern with promises/futures
