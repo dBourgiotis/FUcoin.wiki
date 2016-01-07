@@ -1,0 +1,3 @@
+- Atomic Transaction
+     - What algorithms are there? (eg 2-Phase-Commit)
+     - How can they be implemented in Akka?
